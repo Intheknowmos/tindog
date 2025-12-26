@@ -1,0 +1,134 @@
+* {
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family:  'Poppins', sans-serif;
+    display: flex;
+    background: linear-gradient(180deg, #FFFFFF 0%, #F6F7FB 100%);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.container {
+    width: 100vw;
+}
+
+#profile-image {
+    width: 100%;
+    position: relative;
+}
+
+#card {
+    position: relative;
+    width: 100%;
+}
+
+.dog-info {
+    position: absolute;
+    color: white;
+    bottom: 10px;
+    left: 10px;
+    text-shadow: 0px 0px 4px #000;
+}
+
+.like-image,
+.nope-image {
+    height: 120px;
+    width: 230px;
+    position: absolute;
+    top: 10%;
+    left: 15%;
+    transform: rotate(-30deg);
+    display: none;
+}
+
+.dog-img {
+    width: 100%;
+    border-radius: 5px;
+    height: 500px;
+    object-fit: cover;
+}
+
+span {
+    position: absolute;
+    color: #fff;
+    top: 95%;
+    left: 10%;
+
+}
+
+#reject-btn {
+    /* padding: 1em; */
+    height: 100px;
+    width: 100px;
+    background-image: url("images/nope-icon.png");
+    background-color: #fff;
+    background-position: center;
+    background-repeat: no-repeat;
+    border: 1px solid #fff;
+    border-radius: 50px;
+    box-shadow: -2px 2px 5px grey;
+    cursor: pointer;
+    transform: scale(1);
+    transition: transform 250ms;
+}
+
+.btn-div {
+    padding: 10px;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+#accept-btn {
+    height: 100px;
+    width: 100px;
+    background-image: url("images/like-icon.png");
+    background-color: #fff;
+    background-position: center;
+    background-repeat: no-repeat;
+    border: 1px solid #fff;
+    border-radius: 50px;
+    box-shadow: -2px 2px 5px grey;
+    cursor: pointer;
+    transform: scale(1);
+    transition: transform 250ms;
+}
+
+#accept-btn:hover,
+#accept-btn:focus {
+    background-color: rgba(0, 216, 148, .3);
+    transform: scale(1.1);
+}
+
+#reject-btn:hover,
+#reject-btn:focus {
+    background-color: rgba(232, 45, 112, .3);
+    transform: scale(1.1);
+}
+
+@media screen and (min-width:600px) {
+    .container {
+        height: 100vh;
+        max-width: 800px;
+        margin: 0 auto;
+    }
+
+    #profile-image {
+        position: relative;
+    }
+
+    span {
+        position: absolute;
+        top: 95%;
+        left: 20%;
+    }
+}
+
